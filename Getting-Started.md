@@ -19,7 +19,8 @@ Dependency
 ```
 	<dependency>
 	    <groupId>com.github.thedude86</groupId>
-	    <artifactId>blocks</artifactId>
+	    <artifactId>block</artifactId>
 	    <version>1.0.7</version>
+            <scope>provided</scope>
 	</dependency>
 ```

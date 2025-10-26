@@ -2,7 +2,22 @@
 
 First thing to do is add the Apps API Dependency:
 
+**Note:** Please update to the latest release version published on Github, I'm too lazy to update this page with every update.
+
 ### Gradle
+
+```
+repositories {
+    ...
+    maven("https://jitpack.io") //Add this line to your "repositories" in your build.gradle.kts
+}
+```
+
+```
+dependencies {
+    compileOnly("com.github.thedude86:block:1.0.7") 
+}
+```
 
 ### Maven
 pom.xml
@@ -21,6 +36,6 @@ Dependency
 	    <groupId>com.github.thedude86</groupId>
 	    <artifactId>block</artifactId>
 	    <version>1.0.7</version>
-            <scope>provided</scope>
+        <scope>provided</scope>
 	</dependency>
 ```

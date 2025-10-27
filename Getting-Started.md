@@ -16,6 +16,7 @@ repositories {
 ```
 dependencies {
     compileOnly("com.github.thedude86:block:1.0.7") 
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.3") //You only need to add this dependency if you are using Java to implement this API
 }
 ```
 
